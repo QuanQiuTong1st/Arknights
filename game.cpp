@@ -87,6 +87,10 @@ void Enemy::holdAttack() { atkTimer = cs.interval; }                    // 没�
 //   现在是空的：敌人不掉血、打不死。
 void Enemy::takeDamage(const CombatStats& atk)
 {
+    atk =atk;
+
+    return;
+    
     //待完成
 }
 
